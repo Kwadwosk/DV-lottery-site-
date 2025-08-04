@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SK DV Lottery Registration</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    form {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 600px;
+      margin: 20px auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background-color: #003366;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #005599;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #003366;
+      color: white;
+    }
+    .note {
+      background-color: #fff3cd;
+      color: #856404;
+      border: 1px solid #ffeeba;
+      padding: 15px;
+      margin: 20px auto;
+      border-radius: 8px;
+      max-width: 600px;
+    }
+    .info-section {
+      background-color: white;
+      padding: 20px;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      max-width: 900px;
+    }
+    h3 {
+      color: #003366;
+    }
+    ul {
+      margin-left: 20px;
+    }
+    .whatsapp-link {
+      text-align: center;
+      margin-top: 30px;
+    }
+    .whatsapp-link a {
+      background-color: #25d366;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .whatsapp-link a:hover {
+      background-color: #128c7e;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to SK DV Lottery Registration</h1>
+    <p>We help you register for the U.S. Diversity Visa Lottery</p>
+  </header>
+  <main>
+    <h2>Registration Form</h2>
+    <form action="https://formsubmit.co/sidakwadwo5@gmail.com" method="POST">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_autoresponse" value="Thank you for registering with SK DV Lottery. We will review your information and contact you shortly.">
+      <input type="hidden" name="_format" value="pdf">
+
+      <input type="text" name="Full Name" placeholder="Full Name" required>
+      <input type="email" name="Email" placeholder="Email Address" required>
+      <input type="tel" name="Phone Number" placeholder="Phone Number" required>
+      <input type="text" name="Country of Birth" placeholder="Country of Birth" required>
+      <input type="date" name="Date of Birth" required>
+      <select name="Marital Status" required>
+        <option value="">Select Marital Status</option>
+        <option value="Single">Single</option>
+        <option value="Married">Married</option>
+        <option value="Divorced">Divorced</option>
+      </select>
+
+      <textarea name="Spouse Details" placeholder="If married, provide spouse full name, date of birth, country of birth" rows="4"></textarea>
+      <textarea name="Child Details" placeholder="If you have children, provide each child's full name, date of birth, and country of birth" rows="4"></textarea>
+
+      <textarea name="Additional Info" placeholder="Any additional information..." rows="4"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="note">
+      <strong>Important:</strong>
+      <ul>
+        <li>Take at least <strong>5 high-quality passport photos</strong> in JPEG format from a professional photographer.</li>
+        <li><strong>No editing or filters</strong> should be applied. Use original size and clarity only.</li>
+        <li>If you are <strong>married</strong>, provide accurate details of your spouse as required by the DV Lottery.</li>
+        <li>If you have <strong>children</strong>, provide all details and passport pictures of each child.</li>
+        <li>You will receive instructions on how to send the passport pictures for editing and processing in Adobe Photoshop.</li>
+        <li>After submitting the form, your confirmation details will be saved and sent to SK DV Lottery as a PDF for record keeping.</li>
+      </ul>
+    </div>
+
+    <div class="info-section">
+      <h3>DV Lottery Important Information</h3>
+      <p>The Diversity Visa (DV) Lottery is a U.S. government program that provides a limited number of visas each year to people from countries with low immigration rates to the United States.</p>
+
+      <h4>Key Deadlines</h4>
+      <ul>
+        <li>Registration usually opens in early October and closes in early November each year.</li>
+        <li>It’s important to submit your application only during the official entry period.</li>
+      </ul>
+
+      <h4>Photo Requirements</h4>
+      <ul>
+        <li>Photos must be recent (taken within the last six months).</li>
+        <li>JPEG format, with a white or off-white background.</li>
+        <li>Face must be fully visible, without hats or glasses.</li>
+        <li>No digital edits or filters allowed.</li>
+      </ul>
+
+      <h4>Common FAQs</h4>
+      <ul>
+        <li><strong>Q:</strong> Can I submit more than one application?<br><strong>A:</strong> No. Only one entry per person is allowed. Multiple entries disqualify you.</li>
+        <li><strong>Q:</strong> How do I know if I won?<br><strong>A:</strong> Winners are randomly selected and can check their status online at the official DV website the following year.</li>
+        <li><strong>Q:</strong> Do I need a lawyer or agent?<br><strong>A:</strong> No, but many use agents like SK DV Lottery Registration for assistance.</li>
+        <li><strong>Q:</strong> Is there a fee to enter?<br><strong>A:</strong> No. The entry is free. Fees only apply after winning for visa processing.</li>
+      </ul>
+
+      <h4>Tips for a Successful Application</h4>
+      <ul>
+        <li>Fill in all fields carefully and accurately.</li>
+        <li>Use your real legal name exactly as on your passport.</li>
+        <li>Keep copies of your submission confirmation and photos.</li>
+        <li>Follow all instructions and deadlines closely.</li>
+      </ul>
+    </div>
+
+    <div class="whatsapp-link">
+      <p>📢 Want updates and support? Join our WhatsApp group:</p>
+      <a href="https://chat.whatsapp.com/HsAKS6Oiy7OHolGlF5hcB6?mode=ac_t" target="_blank">Join WhatsApp Group</a>
+    </div>
+  </main>
+  <footer>
+    <p>Contact us:</p>
+    <p>📞 Phone: +233 543 909 355</p>
+    <p>📱 WhatsApp: +233 543 909 355</p>
+    <p>✉️ Email: sidakwadwo5@gmail.com</p>
+    <p>&copy; 2025 SK DV Lottery Registration</p>
+  </footer>
+</body>
+</html>
